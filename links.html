@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04231B" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Guest links</title>
+    <style>
+      :root { --gold:#F6DD9A; --gold2:#D4AF37; --em:#04231B; --em2:#0B4A39; --ivory:#F7F2E8; }
+      * { box-sizing: border-box; }
+      body { margin:0; min-height:100vh; background: radial-gradient(900px 600px at 50% -10%, #0b4a39, #031a14 70%) fixed; color:var(--ivory); font:17px/1.5 Georgia, "Times New Roman", serif; -webkit-text-size-adjust:100%; }
+      .wrap { max-width: 640px; margin: 0 auto; padding: 28px 18px 80px; }
+      h1 { margin:0 0 4px; font: 400 34px/1.2 "Pinyon Script", cursive; color: var(--gold); letter-spacing: .01em; }
+      .sub { margin:0 0 22px; opacity:.85; font-style: italic; }
+      label { display:block; margin: 18px 0 6px; font: 600 11px/1.4 "Cinzel", Georgia, serif; letter-spacing:.2em; text-transform:uppercase; color: var(--gold); }
+      input, textarea { width:100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(231,196,105,.55); background: rgba(3,26,20,.7); color: var(--ivory); font: inherit; }
+      textarea { min-height: 120px; resize: vertical; }
+      textarea.msg { min-height: 92px; }
+      .hint { font-size: 14px; opacity:.7; margin: 6px 0 0; }
+      .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding: 11px 16px; border-radius: 99px; border:1px solid var(--gold2); background: linear-gradient(#137a5a,#0b4a39); color: var(--gold); font: 600 12px/1 "Cinzel", Georgia, serif; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; cursor:pointer; }
+      .btn.ghost { background: transparent; }
+      .btn.wa { background: linear-gradient(#25a35a,#0f7a3e); color:#fff; border-color:#7be0a4; }
+      .row { margin: 12px 0 0; padding: 14px; border:1px solid rgba(231,196,105,.35); border-radius: 14px; background: rgba(3,26,20,.55); }
+      .row b { display:block; font-size: 19px; color: var(--gold); }
+      .row code { display:block; margin:4px 0 10px; font-size: 13px; opacity:.75; word-break: break-all; }
+      .acts { display:flex; flex-wrap:wrap; gap:8px; }
+      .bar { display:flex; flex-wrap:wrap; gap:10px; margin-top: 18px; align-items:center; }
+      .ok { color:#8df5cc; font-size:14px; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Personal links</h1>
+      <p class="sub">One link per guest &mdash; their name appears on their own invitation.</p>
+
+      <label for="base">Website address</label>
+      <input id="base" type="url" inputmode="url" autocapitalize="off" spellcheck="false" />
+      <p class="hint">The address where you uploaded the invitation (filled in automatically when you open this page from there).</p>
+
+      <label for="names">Guest names &mdash; one per line</label>
+      <textarea id="names" placeholder="Shaheen Khala&#10;Imran Bhai, 919812345678&#10;Ammi Jaan"></textarea>
+      <p class="hint">Optional: add a comma and the WhatsApp number (with country code) to send straight to that person.</p>
+
+      <label for="msg">Message</label>
+      <textarea id="msg" class="msg"></textarea>
+      <p class="hint"><code>{name}</code> and <code>{link}</code> are replaced for every guest.</p>
+
+      <div class="bar"><button class="btn" id="make" type="button">Make links</button><button class="btn ghost" id="copyall" type="button" hidden>Copy all</button><span class="ok" id="ok" role="status"></span></div>
+      <div id="rows"></div>
+    </main>
+    <script type="module" src="/src/links.js"></script>
+  </body>
+</html>

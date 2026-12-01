@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04231B" />
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESC}}" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{TITLE}}" />
+    <meta property="og:description" content="{{DESC}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {{OG_EXTRA}}
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preload" as="image" href="./img/doors-frame.webp" type="image/webp" />
+    <link rel="preload" as="image" href="./img/door-l.webp" type="image/webp" />
+    <link rel="preload" as="image" href="./img/door-r.webp" type="image/webp" />
+    <link rel="preload" as="image" href="./img/hall.webp" type="image/webp" fetchpriority="low" />
+    <style>
+      /* first paint before the stylesheet arrives */
+      html,body{margin:0;height:100%;background:#031A14}
+    </style>
+  </head>
+  <body>
+    <div id="app" class="stage"></div>
+    <noscript>
+      <p style="color:#F6DD9A;font:20px Georgia,serif;text-align:center;padding:40px 20px">
+        This invitation needs JavaScript. Please open the link in your phone&rsquo;s browser (Chrome or Safari).
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
