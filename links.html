@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04231B" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Guest links</title>
+    <style>:root{--gold:#f6dd9a;--gold2:#d4af37;--em:#04231b;--em2:#0b4a39;--ivory:#f7f2e8}*{box-sizing:border-box}body{min-height:100vh;color:var(--ivory);-webkit-text-size-adjust:100%;background:radial-gradient(900px 600px at 50% -10%,#0b4a39,#031a14 70%) fixed;margin:0;font:17px/1.5 Georgia,Times New Roman,serif}.wrap{max-width:640px;margin:0 auto;padding:28px 18px 80px}h1{color:var(--gold);letter-spacing:.01em;margin:0 0 4px;font:400 34px/1.2 Pinyon Script,cursive}.sub{opacity:.85;margin:0 0 22px;font-style:italic}label{letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:18px 0 6px;font:600 11px/1.4 Cinzel,Georgia,serif;display:block}input,textarea{width:100%;color:var(--ivory);font:inherit;background:#031a14b3;border:1px solid #e7c4698c;border-radius:10px;padding:12px 14px}textarea{resize:vertical;min-height:120px}textarea.msg{min-height:92px}.hint{opacity:.7;margin:6px 0 0;font-size:14px}.btn{border:1px solid var(--gold2);color:var(--gold);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;background:linear-gradient(#137a5a,#0b4a39);border-radius:99px;justify-content:center;align-items:center;gap:8px;padding:11px 16px;font:600 12px/1 Cinzel,Georgia,serif;text-decoration:none;display:inline-flex}.btn.ghost{background:0 0}.btn.wa{color:#fff;background:linear-gradient(#25a35a,#0f7a3e);border-color:#7be0a4}.row{background:#031a148c;border:1px solid #e7c46959;border-radius:14px;margin:12px 0 0;padding:14px}.row b{color:var(--gold);font-size:19px;display:block}.row code{opacity:.75;word-break:break-all;margin:4px 0 10px;font-size:13px;display:block}.acts{flex-wrap:wrap;gap:8px;display:flex}.bar{flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;display:flex}.ok{color:#8df5cc;font-size:14px}</style>
+    <script type="module" crossorigin src="./assets/links-Bf4clVzE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/copy-D2UV4VK2.js">
+    <link rel="stylesheet" crossorigin href="./assets/links-Do9AZw8u.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Personal links</h1>
+      <p class="sub">One link per guest &mdash; their name appears on their own invitation.</p>
+
+      <label for="base">Website address</label>
+      <input id="base" type="url" inputmode="url" autocapitalize="off" spellcheck="false" />
+      <p class="hint">The address where you uploaded the invitation (filled in automatically when you open this page from there).</p>
+
+      <label for="names">Guest names &mdash; one per line</label>
+      <textarea id="names" placeholder="Shaheen Khala&#10;Imran Bhai, 919812345678&#10;Ammi Jaan"></textarea>
+      <p class="hint">Optional: add a comma and the WhatsApp number (with country code) to send straight to that person.</p>
+
+      <label for="msg">Message</label>
+      <textarea id="msg" class="msg"></textarea>
+      <p class="hint"><code>{name}</code> and <code>{link}</code> are replaced for every guest.</p>
+
+      <div class="bar"><button class="btn" id="make" type="button">Make links</button><button class="btn ghost" id="copyall" type="button" hidden>Copy all</button><span class="ok" id="ok" role="status"></span></div>
+      <div id="rows"></div>
+    </main>
+  </body>
+</html>
