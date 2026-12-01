@@ -6,7 +6,7 @@
 export const INVITE = {
   // Final https address after you upload the site (needed for the WhatsApp preview picture).
   // Example: "https://tofik-aksha.netlify.app"
-  siteUrl: "https://tofikmt5.github.io/invatation-",
+  siteUrl: "https://invatation-sooty.vercel.app",
 
   couple: { groom: "Tofik", bride: "Aksha" },
 

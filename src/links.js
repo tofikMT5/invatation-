@@ -11,7 +11,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 const here = location.origin + location.pathname.replace(/links(?:\.html)?$/, "");
 $("#base").value = INVITE.siteUrl ? INVITE.siteUrl.replace(/\/+$/, "") + "/" : /^https?:/.test(here) ? here : "";
-$("#base").placeholder = "https://tofikmt5.github.io/invatation-/";
+$("#base").placeholder = "https://invatation-sooty.vercel.app/";
 $("#msg").value = copy.share.template;
 $("#names").value = localStorage.getItem("chudi-links-names") || "";
 
